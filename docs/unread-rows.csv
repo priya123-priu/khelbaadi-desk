@@ -1,0 +1,13 @@
+row_no,outcome,reason,venue,court,date,time,notes
+914,UNKNOWN_PITCH,venue or court cannot be matched,RAU,Badminton,19 Dec,6pm-7pm,
+915,BAD_DATE,date or repeat cannot be read,RAU,Cricket,31 Nov,6-7 pm,
+916,BAD_TIME,time cannot be read,RAU,Cricket,23 Dec,6:30-7:30 pm,
+919,NEEDS_PHONE,phone is blank or not valid,PL,Terrace,19-12-26,19-20,will send number
+927,UNKNOWN_PITCH,venue or court cannot be matched,VN,,19 Dec,6-7 pm,
+928,BAD_TIME,time cannot be read,VN,Box 1,25/12/2026,11-12 am,
+931,NEEDS_PHONE,phone is blank or not valid,VN,Box 1,27/12/2026,5-6 pm,
+932,BAD_DATE,date or repeat cannot be read,VN,Box 2,12/19/2026,6-7 pm,
+933,UNKNOWN_PITCH,venue or court cannot be matched,Bhawarkua,Box 1,19/12/2026,6-7 pm,new venue?
+934,BAD_TIME,time cannot be read,VN,Box 2,28/12/2026,5-9 pm,
+940,BAD_DATE,date or repeat cannot be read,RAU,Cricket,15 Feb,7pm-8pm,
+942,BAD_DATE,date or repeat cannot be read,VN,Box 1,24/12/2026,6-7 pm,every Thu till 31 Dec and
